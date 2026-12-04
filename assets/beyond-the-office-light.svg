@@ -8,7 +8,7 @@
     <stop offset="0" stop-color="#2F6FAE" stop-opacity="0.22"/><stop offset="0.55" stop-color="#2F6FAE" stop-opacity="0.05"/><stop offset="1" stop-color="#2F6FAE" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="boglow2" cx="0.75" cy="0.25" r="0.3">
-    <stop offset="0" stop-color="#2B7C95" stop-opacity="0.14"/><stop offset="1" stop-color="#2B7C95" stop-opacity="0"/>
+    <stop offset="0" stop-color="#216A80" stop-opacity="0.14"/><stop offset="1" stop-color="#216A80" stop-opacity="0"/>
   </radialGradient>
   <pattern id="bogrid" width="40" height="40" patternUnits="userSpaceOnUse">
     <path d="M40 0H0V40" fill="none" stroke="#0F1E33" stroke-opacity="0.025" stroke-width="1"/>
@@ -20,22 +20,22 @@
 <rect width="1600" height="400" fill="url(#bogrid)"/>
 <rect width="1600" height="400" fill="url(#boglow)"/>
 <rect width="1600" height="400" fill="url(#boglow2)"/>
-<defs><linearGradient id="ridgefade" gradientUnits="userSpaceOnUse" x1="760" y1="0" x2="1600" y2="0"><stop offset="0" stop-color="#2B7C95" stop-opacity="0"/><stop offset="0.3" stop-color="#2B7C95" stop-opacity="1"/><stop offset="1" stop-color="#2B7C95" stop-opacity="1"/></linearGradient></defs>
+<defs><linearGradient id="ridgefade" gradientUnits="userSpaceOnUse" x1="760" y1="0" x2="1600" y2="0"><stop offset="0" stop-color="#216A80" stop-opacity="0"/><stop offset="0.3" stop-color="#216A80" stop-opacity="1"/><stop offset="1" stop-color="#216A80" stop-opacity="1"/></linearGradient></defs>
 <path d="M760 254.9 L780 260.4 L800 267.8 L820 280.4 L840 287.7 L860 291.5 L880 295.1 L900 292.6 L920 291.0 L940 289.8 L960 294.4 L980 293.5 L1000 294.8 L1020 290.2 L1040 290.7 L1060 294.9 L1080 290.1 L1100 290.5 L1120 290.7 L1140 286.1 L1160 280.8 L1180 271.7 L1200 259.5 L1220 257.0 L1240 256.6 L1260 262.2 L1280 272.9 L1300 280.0 L1320 287.0 L1340 286.8 L1360 286.7 L1380 281.6 L1400 278.4 L1420 275.7 L1440 278.4 L1460 283.3 L1480 283.8 L1500 288.0 L1520 291.9 L1540 294.2 L1560 297.1 L1580 297.5 L1600 295.9" fill="none" stroke="url(#ridgefade)" stroke-opacity="0.3" stroke-width="1.2"/>
 <path d="M760 314.4 L780 313.7 L800 317.2 L820 314.5 L840 316.8 L860 313.1 L880 313.7 L900 318.7 L920 317.0 L940 312.1 L960 314.3 L980 311.4 L1000 315.7 L1020 318.3 L1040 314.3 L1060 310.3 L1080 307.6 L1100 301.2 L1120 292.5 L1140 284.1 L1160 284.8 L1180 292.5 L1200 298.6 L1220 307.1 L1240 313.2 L1260 311.5 L1280 314.7 L1300 309.9 L1320 307.9 L1340 308.1 L1360 305.6 L1380 311.5 L1400 311.4 L1420 317.2 L1440 317.2 L1460 319.5 L1480 319.5 L1500 315.3 L1520 315.4 L1540 316.3 L1560 309.2 L1580 308.4 L1600 302.4" fill="none" stroke="url(#ridgefade)" stroke-opacity="0.22" stroke-width="1.2"/>
 <path d="M760 337.4 L780 338.4 L800 341.5 L820 335.7 L840 339.7 L860 338.6 L880 335.0 L900 337.7 L920 338.6 L940 340.7 L960 340.6 L980 335.9 L1000 334.1 L1020 326.7 L1040 322.8 L1060 318.5 L1080 314.5 L1100 319.7 L1120 323.8 L1140 327.5 L1160 336.3 L1180 339.0 L1200 334.8 L1220 334.1 L1240 336.0 L1260 335.4 L1280 332.4 L1300 332.4 L1320 338.6 L1340 335.6 L1360 337.1 L1380 339.4 L1400 340.7 L1420 342.6 L1440 342.5 L1460 335.5 L1480 337.1 L1500 330.7 L1520 329.4 L1540 323.1 L1560 323.5 L1580 326.8 L1600 330.9" fill="none" stroke="url(#ridgefade)" stroke-opacity="0.15" stroke-width="1.2"/>
-<circle cx="1290" cy="170" r="54" fill="none" stroke="#2B7C95" stroke-opacity="0.5"/>
-<circle cx="1290" cy="170" r="78" fill="none" stroke="#2B7C95" stroke-opacity="0.2"/>
-<circle cx="1290" cy="170" r="104" fill="none" stroke="#2B7C95" stroke-opacity="0.1"/>
-<circle cx="1290" cy="170" r="30" fill="#2B7C95" fill-opacity="0.14"/>
+<circle cx="1290" cy="170" r="54" fill="none" stroke="#216A80" stroke-opacity="0.5"/>
+<circle cx="1290" cy="170" r="78" fill="none" stroke="#216A80" stroke-opacity="0.2"/>
+<circle cx="1290" cy="170" r="104" fill="none" stroke="#216A80" stroke-opacity="0.1"/>
+<circle cx="1290" cy="170" r="30" fill="#216A80" fill-opacity="0.14"/>
 <path d="M900 120 Q1080 30 1250 96" fill="none" stroke="#0F1E33" stroke-opacity="0.35" stroke-dasharray="2 7" stroke-width="1.4"/>
 <circle cx="900" cy="120" r="3" fill="#0F1E33" fill-opacity="0.7"/>
 <path d="M1044.0 210 Q1052.0 201.0 1060 210 Q1068.0 201.0 1076.0 210" fill="none" stroke="#0F1E33" stroke-opacity="0.7" stroke-width="1.6"/>
 <path d="M1098.8 188 Q1104.4 181.7 1110 188 Q1115.6 181.7 1121.2 188" fill="none" stroke="#0F1E33" stroke-opacity="0.7" stroke-width="1.6"/>
-<text x="88" y="116" font-size="15" font-weight="600" fill="#2B7C95" text-anchor="start" letter-spacing="4.2">BEYOND THE OFFICE</text>
+<text x="88" y="116" font-size="15" font-weight="600" fill="#216A80" text-anchor="start" letter-spacing="4.2">BEYOND THE OFFICE</text>
 <text x="88" y="176" font-size="40" font-weight="500" fill="#0F1E33" text-anchor="start" letter-spacing="-0.4">Wildlife photography, travel</text>
 <text x="88" y="226" font-size="40" font-weight="500" fill="#0F1E33" text-anchor="start" letter-spacing="-0.4">and exploration.</text>
-<text x="88" y="286" font-size="20" font-weight="300" fill="#5A7795" text-anchor="start">Patience, observation and curiosity — in the field and at work.</text>
+<text x="88" y="286" font-size="20" font-weight="300" fill="#46617E" text-anchor="start">Patience, observation and curiosity — in the field and at work.</text>
 </g>
 <rect x="0.5" y="0.5" width="1599" height="399" rx="18" fill="none" stroke="#CBD7E4" stroke-width="1"/>
 </svg>
