@@ -195,12 +195,12 @@ def tile(fname, kicker, title, line1, line2, status, alt, size=36):
 
 
 TILES = [
-    tile("flagship-ai-universe.svg", "Flagship platform", "AI Universe", "Ten specialist agents, one safety", "gateway, the owner in control.", "BETA  ·  445 TESTS",
-         "AI Universe — private multi-agent AI ecosystem. Beta, 445 tests."),
-    tile("flagship-oracle.svg", "AI second brain", "The Oracle", "Local-first knowledge with answers", "that arrive with their evidence.", "BETA  ·  313 TESTS",
-         "The Oracle — local-first AI second brain with cited answers. Beta, 313 tests."),
-    tile("flagship-gdi.svg", "Defense intelligence", "Global Defense Intelligence", "Cited defense reporting on an", "interactive 3D globe.", "BETA  ·  262 TESTS",
-         "Global Defense Intelligence — cited defense reporting on a 3D globe. Beta, 262 tests.", size=29),
+    tile("flagship-ai-universe.svg", "Flagship platform", "AI Universe", "Ten specialist agents, one safety", "gateway, the owner in control.", "IN ACTIVE USE  ·  1.0.0-RC.1  ·  445 TESTS",
+         "AI Universe — private multi-agent AI ecosystem. In active use; Community Edition v1.0.0-rc.1, 445 tests."),
+    tile("flagship-oracle.svg", "AI second brain", "The Oracle", "Local-first knowledge with answers", "that arrive with their evidence.", "IN ACTIVE USE  ·  1.0.0-RC.1  ·  313 TESTS",
+         "The Oracle — local-first AI second brain with cited answers. In active use; Community Edition v1.0.0-rc.1, 313 tests."),
+    tile("flagship-gdi.svg", "Defense intelligence", "Global Defense Intelligence", "Cited defense reporting on an", "interactive 3D globe.", "IN ACTIVE USE  ·  1.0.0-RC.1  ·  262 TESTS",
+         "Global Defense Intelligence — cited defense reporting on a 3D globe. In active use; Community Edition v1.0.0-rc.1, 262 tests.", size=29),
 ]
 
 
