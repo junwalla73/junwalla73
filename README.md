@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jango-labs/ai-universe"><img src="assets/flagship-ai-universe.svg" width="32.5%" alt="AI Universe — private multi-agent AI ecosystem. Beta."></a>
-  <a href="https://github.com/jango-labs/oracle-second-brain"><img src="assets/flagship-oracle.svg" width="32.5%" alt="The Oracle — local-first AI second brain. Beta."></a>
-  <a href="https://github.com/jango-labs/global-defense-intelligence"><img src="assets/flagship-gdi.svg" width="32.5%" alt="Global Defense Intelligence — cited defense reporting on a 3D globe. Beta."></a>
+  <a href="https://github.com/jango-labs/ai-universe"><img src="assets/flagship-ai-universe.svg" width="32.5%" alt="AI Universe — private multi-agent AI ecosystem. In active use; Community Edition v1.0.0-rc.1."></a>
+  <a href="https://github.com/jango-labs/oracle-second-brain"><img src="assets/flagship-oracle.svg" width="32.5%" alt="The Oracle — local-first AI second brain. In active use; Community Edition v1.0.0-rc.1."></a>
+  <a href="https://github.com/jango-labs/global-defense-intelligence"><img src="assets/flagship-gdi.svg" width="32.5%" alt="Global Defense Intelligence — cited defense reporting on a 3D globe. In active use; Community Edition v1.0.0-rc.1."></a>
 </p>
 
 <p align="center">
