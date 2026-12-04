@@ -254,6 +254,5 @@ files = {"profile-hero.svg": hero(), "philosophy.svg": philosophy(), "focus-area
          "jango-labs-feature.svg": jango_labs(), "beyond-the-office.svg": beyond(), "footer.svg": footer()}
 for n, c in TILES:
     files[n] = c
-for n, c in files.items():
-    (OUT / n).write_text(c)
+write_themed(OUT, files)
 print("\n".join(sorted(files)))
