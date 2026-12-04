@@ -16,13 +16,13 @@
 <rect width="520" height="300" fill="url(#flabg)"/>
 <rect width="520" height="300" fill="url(#flagrid)"/>
 <rect width="520" height="300" fill="url(#flaglow)"/>
-<text x="36" y="64" font-size="15" font-weight="600" fill="#2B7C95" text-anchor="start" letter-spacing="4.2">AI SECOND BRAIN</text>
+<text x="36" y="64" font-size="15" font-weight="600" fill="#216A80" text-anchor="start" letter-spacing="4.2">AI SECOND BRAIN</text>
 <text x="36" y="116" font-size="36" font-weight="600" fill="#0F1E33" text-anchor="start" letter-spacing="-0.5">The Oracle</text>
-<text x="36" y="160" font-size="18" font-weight="300" fill="#5A7795" text-anchor="start">Local-first knowledge with answers</text>
-<text x="36" y="186" font-size="18" font-weight="300" fill="#5A7795" text-anchor="start">that arrive with their evidence.</text>
+<text x="36" y="160" font-size="18" font-weight="300" fill="#46617E" text-anchor="start">Local-first knowledge with answers</text>
+<text x="36" y="186" font-size="18" font-weight="300" fill="#46617E" text-anchor="start">that arrive with their evidence.</text>
 <line x1="36" y1="224" x2="484" y2="224" stroke="#2F6FAE" stroke-opacity="0.22"/>
 <text x="36" y="262" font-size="13" font-weight="600" fill="#0F1E33" text-anchor="start" letter-spacing="1.2" opacity="0.85">IN ACTIVE USE  ·  1.0.0-RC.1  ·  313 TESTS</text>
-<text x="484" y="262" font-size="13" font-weight="600" fill="#2B7C95" text-anchor="end" letter-spacing="2.2">VIEW  →</text>
+<text x="484" y="262" font-size="13" font-weight="600" fill="#216A80" text-anchor="end" letter-spacing="2.2">VIEW  →</text>
 </g>
 <rect x="0.5" y="0.5" width="519" height="299" rx="18" fill="none" stroke="#CBD7E4" stroke-width="1"/>
 </svg>

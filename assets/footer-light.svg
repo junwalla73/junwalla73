@@ -17,8 +17,8 @@
 <rect width="1600" height="220" fill="url(#pfgrid)"/>
 <rect width="1600" height="220" fill="url(#pfglow)"/>
 <text x="800" y="92" dx="5.5" font-size="24" font-weight="600" fill="#0F1E33" text-anchor="middle" letter-spacing="11">JANGO UNWALLA</text>
-<line x1="778" y1="116" x2="822" y2="116" stroke="#2B7C95" stroke-opacity="0.8"/>
-<text x="800" y="156" font-size="18" font-weight="300" fill="#5A7795" text-anchor="middle">Business &amp; technology executive  ·  creator of Jango Labs</text>
+<line x1="778" y1="116" x2="822" y2="116" stroke="#216A80" stroke-opacity="0.8"/>
+<text x="800" y="156" font-size="18" font-weight="300" fill="#46617E" text-anchor="middle">Business &amp; technology executive  ·  creator of Jango Labs</text>
 </g>
 <rect x="0.5" y="0.5" width="1599" height="219" rx="18" fill="none" stroke="#CBD7E4" stroke-width="1"/>
 </svg>
