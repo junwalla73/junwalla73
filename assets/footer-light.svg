@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="220" viewBox="0 0 1600 220" role="img" aria-label="Jango Unwalla — business and technology executive, creator of Jango Labs." font-family="'SF Pro Display','SF Pro Text','Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif">
+<title>Jango Unwalla — business and technology executive, creator of Jango Labs.</title>
+<defs>
+  <linearGradient id="pfbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F7FAFD"/><stop offset="0.6" stop-color="#F1F5FA"/><stop offset="1" stop-color="#EAF0F7"/>
+  </linearGradient>
+  <radialGradient id="pfglow" cx="0.5" cy="1.2" r="0.8">
+    <stop offset="0" stop-color="#2F6FAE" stop-opacity="0.22"/><stop offset="0.55" stop-color="#2F6FAE" stop-opacity="0.05"/><stop offset="1" stop-color="#2F6FAE" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="pfgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#0F1E33" stroke-opacity="0.025" stroke-width="1"/>
+  </pattern>
+  <clipPath id="pfclip"><rect width="1600" height="220" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#pfclip)">
+<rect width="1600" height="220" fill="url(#pfbg)"/>
+<rect width="1600" height="220" fill="url(#pfgrid)"/>
+<rect width="1600" height="220" fill="url(#pfglow)"/>
+<text x="800" y="92" dx="5.5" font-size="24" font-weight="600" fill="#0F1E33" text-anchor="middle" letter-spacing="11">JANGO UNWALLA</text>
+<line x1="778" y1="116" x2="822" y2="116" stroke="#2B7C95" stroke-opacity="0.8"/>
+<text x="800" y="156" font-size="18" font-weight="300" fill="#5A7795" text-anchor="middle">Business &amp; technology executive  ·  creator of Jango Labs</text>
+</g>
+<rect x="0.5" y="0.5" width="1599" height="219" rx="18" fill="none" stroke="#CBD7E4" stroke-width="1"/>
+</svg>
